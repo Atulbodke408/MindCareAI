@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+.env
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+.env.local
+
+# AI Models
+*.h5
+!ai_model/alzheimer_model.h5
+*.pb
+ai_model/dataset/
+ai_model/logs/
+*.png
+!frontend/public/*.png
+
+# Uploads
+backend/uploads/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
