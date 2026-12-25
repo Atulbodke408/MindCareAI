@@ -264,3 +264,45 @@ This system is built for educational, research, and clinical-assistance purposes
 ## 📄 License
 
 MIT License — free to use and modify for educational and commercial purposes.
+
+<!-- -------------------------------push the chenges on github -->
+
+## Git Workflow – How to Push Changes
+
+Follow these steps whenever you make changes to the project.
+
+### 1. Check Current Branch
+
+```bash
+git branch
+```
+
+### 2. Add All Changes
+
+```bash
+git add .
+```
+
+### 3. Commit Changes
+
+```bash
+git commit -m "Updated project features"
+```
+
+### 4. Push Changes to Master Branch
+
+```bash
+git push origin master
+```
+
+### Important Notes
+
+- Always check your current branch before pushing changes.
+- Push development changes to the `master` branch.
+- Do not push directly to the `main` branch.
+- Test all changes before creating a Pull Request.
+- Merge changes into `main` only after testing and review.
+
+### Workflow
+
+`master` → Development → Testing → Pull Request → Review → Merge into `main`
